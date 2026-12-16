@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/cron/renovar-tokens-redes",
+      "schedule": "15 6 * * *"
+    }
+  ]
+}
